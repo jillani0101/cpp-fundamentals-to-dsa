@@ -1,0 +1,17 @@
+#include<iostream>
+using namespace std;
+
+class Student{
+public:
+    int id;
+    void show(){
+        cout<<id;
+    }
+};
+
+int main(){
+    Student s; // object
+    s.id=10;   
+    s.show();
+    return 0;
+}
